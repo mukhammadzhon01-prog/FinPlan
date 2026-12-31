@@ -1,0 +1,8 @@
+{
+  "name": "finplan-local",
+  "version": "0.1.0-rc.1",
+  "private": true,
+  "license": "SEE LICENSE IN LICENSE",
+  "engines": {"node": ">=22"},
+  "scripts": {"start": "node server.mjs", "test": "node --test"}
+}
