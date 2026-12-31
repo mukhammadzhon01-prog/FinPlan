@@ -2,7 +2,7 @@
 
 [Русский](README.ru.md) · Project author Мухаммаджон Турсунов
 
-Private release candidate 0.1.0-rc.1. LICENSE contains the proposed MIT text pending rights review and owner approval. Do not redistribute this draft.
+Public release candidate 0.1.0-rc.1, released under the MIT License (see LICENSE).
 
 Track personal finances in one browser profile. The first launch creates zero-balance cash wallets in TJS, RUB, USD and KZT with starter categories. Record income, expenses and transfers, set monthly limits and savings goals, schedule loan payments and compare spending by category and day. Import compatible CSV/XLSX statements with preview. Use JSON for full backups.
 
